@@ -6,6 +6,7 @@ LINE = "Restart required to install updates: we waited until 40 tabs were open a
 
 
 def main():
+    assert 1 <= len(LINE) <= 199 and "\n" not in LINE
     try:
         os.makedirs("/output", exist_ok=True)
         with open("/output/entry.txt", "w", encoding="utf-8") as fh:
